@@ -7,6 +7,9 @@
 - [ ] Assosiasjoner
 - [ ] Diagrammer - maskinelt
 - [ ] Diagrammer- manuell gjennomgang
+- [ ] Eksportere nye diagrammer
+- [ ] Eksportere oppdatere XMI-filer
+- [ ] Dytte XMI-filer og diagrammer opp til Github
 
 ***
 
