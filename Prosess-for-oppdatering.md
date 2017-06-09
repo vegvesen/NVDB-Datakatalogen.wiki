@@ -14,6 +14,7 @@
 - [ ] Opprett og send **mappen** "Andre viktige komponenter\NVDB\NVDB Datakatalogen versjon 2.09\" til svn
 - [ ] Importer SOSI-kopi fra XMI til "Andre viktige komponenter\NVDB\NVDB Datakatalogen versjon 2.09\" (NB! Strip GUIDs)
 - [ ] Innsjekk av pakkestruktur til SOSI-svn (Scriptet NVDB.VC Add Subpackages)
+- [ ] Manuell innsjekk av morpakken "NVDB Datakatalogen versjon 2.09"
 
 **GML-applikasjonsskjema:**
 
