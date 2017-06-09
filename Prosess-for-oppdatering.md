@@ -1,0 +1,27 @@
+**Original Datakatalog:**
+- [ ] Datatyper
+- [ ] Vegobjekttyper
+- [ ] Egenskapstyper
+- [ ] Kodelister
+- [ ] Kodelisteverdier
+- [ ] Assosiasjoner
+- [ ] Diagrammer - maskinelt
+- [ ] Diagrammer- manuell gjennomgang
+
+**SOSI-kopi:**
+- [ ] Generering av full SOSI-kopi (Scriptet NVDB.Dakat2SOSI 1_Konverter) - [parametre](https://www.evernote.com/shard/s95/nl/10393512/3a6917af-a08a-4cd1-90db-dced7f35ab57))
+- [ ] Eksporter SOSI-kopi til XMI
+- [ ] Opprett og send **mappen** "Andre viktige komponenter\NVDB\NVDB Datakatalogen versjon 2.09\" til svn
+- [ ] Importer SOSI-kopi fra XMI til "Andre viktige komponenter\NVDB\NVDB Datakatalogen versjon 2.09\" (NB! Strip GUIDs)
+- [ ] Innsjekk av pakkestruktur til SOSI-svn (Scriptet NVDB.VC Add Subpackages)
+
+**GML-applikasjonsskjema:**
+
+**Objektliste ferdigvegsdata:**
+
+
+
+
+
+
+
