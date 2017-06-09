@@ -8,6 +8,8 @@
 - [ ] Diagrammer - maskinelt
 - [ ] Diagrammer- manuell gjennomgang
 
+***
+
 **SOSI-kopi:**
 - [ ] Generering av full SOSI-kopi (Scriptet NVDB.Dakat2SOSI 1_Konverter) - [parametre](https://www.evernote.com/shard/s95/nl/10393512/3a6917af-a08a-4cd1-90db-dced7f35ab57))
 - [ ] Eksporter SOSI-kopi til XMI
@@ -17,8 +19,14 @@
 - [ ] Manuell innsjekk av morpakken "NVDB Datakatalogen versjon 2.09"
 - [ ] Slett eldste versjon av foregående versjoner (kun 4 versjoner i pakken)
 
+***
 
 **GML-applikasjonsskjema:**
+- [ ] Kjør script NVDB.GML Generer applikasjonsskjema pr vegobjekttype 
+- [ ] Manuell endring av SOSIFelles.xsd for Vegreferanse pga duplikate egenskaper og kodelister (https://github.com/jetgeo/NVDBGML/issues/4)
+
+
+***
 
 **Objektliste ferdigvegsdata:**
 
