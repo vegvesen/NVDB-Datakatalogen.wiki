@@ -26,7 +26,7 @@
 
 **GML-applikasjonsskjema:**
 - [ ] Kjør script NVDB.GML Generer applikasjonsskjema pr vegobjekttype 
-- [ ] Manuell endring av SOSIFelles.xsd for Vegreferanse pga duplikate egenskaper og kodelister (https://github.com/jetgeo/NVDBGML/issues/4)
+- [ ] Manuell endring av SOSIFelles.xsd for Vegreferanse pga duplikate egenskaper og kodelister (https://github.com/vegvesen/NVDB-Datakatalogen/issues/3)
 
 
 ***
