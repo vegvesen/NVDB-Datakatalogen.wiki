@@ -27,6 +27,7 @@
 **GML-applikasjonsskjema:**
 - [ ] Kjør script NVDB.GML Generer applikasjonsskjema pr vegobjekttype 
 - [ ] Manuell endring av SOSIFelles.xsd for Vegreferanse pga duplikate egenskaper og kodelister (https://github.com/vegvesen/NVDB-Datakatalogen/issues/3)
+- [ ] Generer koblingstabeller (csv) vha scriptet DOC Export mapping files
 
 
 ***
