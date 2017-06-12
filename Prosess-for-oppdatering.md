@@ -21,6 +21,7 @@
 - [ ] Innsjekk av pakkestruktur til SOSI-svn (Scriptet NVDB.VC Add Subpackages)
 - [ ] Manuell innsjekk av morpakken "NVDB Datakatalogen versjon 2.09"
 - [ ] Slett eldste versjon av foregående versjoner (kun 4 versjoner i pakken)
+- [ ] https://github.com/jetgeo/NVDBGML/issues/8 ...
 
 ***
 
