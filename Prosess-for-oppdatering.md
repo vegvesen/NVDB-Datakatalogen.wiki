@@ -21,20 +21,18 @@
 - [ ] Innsjekk av pakkestruktur til SOSI-svn (Scriptet NVDB.VC Add Subpackages)
 - [ ] Manuell innsjekk av morpakken "NVDB Datakatalogen versjon 2.09"
 - [ ] Slett eldste versjon av foregående versjoner (kun 4 versjoner i pakken)
-- [ ] https://github.com/jetgeo/NVDBGML/issues/8 ...
 
 ***
 
 **GML-applikasjonsskjema:**
-- [ ] Kjør script NVDB.GML Generer applikasjonsskjema pr vegobjekttype 
+- [x] Kjør script NVDB.GML Generer applikasjonsskjema pr vegobjekttype 
 - [ ] Manuell endring av SOSIFelles.xsd for Vegreferanse pga duplikate egenskaper og kodelister (https://github.com/vegvesen/NVDB-Datakatalogen/issues/3)
+- [ ] https://github.com/jetgeo/NVDBGML/issues/8 ...
+- [ ] Lag Commit, og dytt til GitHub via GIT Shell
 - [ ] Generer koblingstabeller (csv) vha scriptet DOC Export mapping files
 
 
-***
-
 **Objektliste ferdigvegsdata:**
-
 
 
 
