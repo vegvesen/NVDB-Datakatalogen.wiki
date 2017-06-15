@@ -33,8 +33,14 @@
 
 
 **Objektliste ferdigvegsdata:**
-
-
+- [ ] Generering av full SOSI-kopi (Scriptet NVDB.Dakat2SOSI 1_Konverter) - [parametre](https://www.evernote.com/shard/s95/nl/10393512/3a6917af-a08a-4cd1-90db-dced7f35ab57))
+- [ ] Eksporter OLFV-pakken til XMI
+- [ ] Importer fra XMI til "SOSI Del 3\Statens vegvesen\ObjektlisteFerdigvegsdata" (NB! Strip GUIDs)
+- [ ] Innsjekk av pakke til SOSI-svn (SOSI Del 3\Statens vegvesen\ObjektlisteFerdigvegsdata\ObjektlisteFerdigvegsdata_V390.xmi)
+- [ ] Slett eldste versjon av foregående versjoner (kun 4 versjoner i pakken)
+- [ ] Importer pakken til ShapeChange, og generer GML-Applikasjonsskjema
+- [ ] Kopier GML-Applikasjonsskjema til korrekt mappe
+- [ ] Lag Commit, og dytt til GitHub via GIT Shell
 
 
 
