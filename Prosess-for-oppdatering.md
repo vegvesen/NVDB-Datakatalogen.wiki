@@ -15,11 +15,11 @@
 
 **SOSI-kopi:**
 - [ ] Generering av full SOSI-kopi (Scriptet NVDB.Dakat2SOSI 1_Konverter) - [parametre](https://www.evernote.com/shard/s95/nl/10393512/3a6917af-a08a-4cd1-90db-dced7f35ab57))
-- [ ] Eksporter SOSI-kopi til XMI
-- [ ] Opprett og send **mappen** "Andre viktige komponenter\NVDB\NVDB Datakatalogen versjon 2.09\" til svn
-- [ ] Importer SOSI-kopi fra XMI til "Andre viktige komponenter\NVDB\NVDB Datakatalogen versjon 2.09\" (NB! Strip GUIDs)
+- [ ] I Utforsker: Opprett og send **mappen** "Andre viktige komponenter\NVDB\NVDB Datakatalogen versjon 2.10\" til svn (lag en ny tekstfil for å ha innhold i mappen)
 - [ ] Innsjekk av pakkestruktur til SOSI-svn (Scriptet NVDB.VC Add Subpackages)
-- [ ] Manuell innsjekk av morpakken "NVDB Datakatalogen versjon 2.09"
+- [ ] Manuell innsjekk av morpakken "NVDB Datakatalogen versjon 2.10" (Endre navn fra bare "NVDB Datakatalogen")
+- [ ] Fjern morpakken "NVDB Datakatalogen versjon 2.10" fra NVDB Datakatalog-modellen
+- [ ] Importer morpakken (Get package) "NVDB Datakatalogen versjon 2.10" til "Andre viktige komponenter\NVDB"
 - [ ] Slett eldste versjon av foregående versjoner (kun 4 versjoner i pakken)
 
 ***
