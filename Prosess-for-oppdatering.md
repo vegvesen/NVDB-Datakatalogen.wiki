@@ -8,7 +8,7 @@
 - [ ] Diagrammer - maskinelt
 - [ ] Diagrammer- manuell gjennomgang
 - [ ] Eksportere nye diagrammer
-- [ ] Eksportere oppdatere XMI-filer
+- [ ] Eksportere oppdaterte XMI-filer
 - [ ] Dytte XMI-filer og diagrammer opp til Github
 
 ***
