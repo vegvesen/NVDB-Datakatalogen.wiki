@@ -1,3 +1,9 @@
+NB! For å unngå minneproblemer: EA bør være satt til å bruke JEt 4.0, og MaxLocksPerFile i Registry bør være juster opp til f.eks. 25000.
+https://support.microsoft.com/en-us/help/815281/-file-sharing-lock-count-exceeded-error-message-during-large-transacti
+
+***
+
+
 **Original Datakatalog:**
 - [ ] Datatyper
 - [ ] Vegobjekttyper
