@@ -24,15 +24,10 @@ https://support.microsoft.com/en-us/help/815281/-file-sharing-lock-count-exceede
 
 **SOSI-kopi:**
 - [ ] Utsjekk av hele grenen "NVDB Datakatalogen" i SOSI-modellregister
-
-
-- [ ] Generering av full SOSI-kopi (Scriptet NVDB.Dakat2SOSI 1_Konverter) - [parametre](https://www.evernote.com/shard/s95/nl/10393512/3a6917af-a08a-4cd1-90db-dced7f35ab57))
-- [ ] I Utforsker: Opprett og send **mappen** "Andre viktige komponenter\NVDB\NVDB Datakatalogen versjon 2.10\" til svn (lag en ny tekstfil for å ha innhold i mappen)
-- [ ] Innsjekk av pakkestruktur til SOSI-svn (Scriptet NVDB.VC Add Subpackages)
-- [ ] Manuell innsjekk av morpakken "NVDB Datakatalogen versjon 2.10" (Endre navn fra bare "NVDB Datakatalogen")
-- [ ] Fjern morpakken "NVDB Datakatalogen versjon 2.10" fra NVDB Datakatalog-modellen
-- [ ] Importer morpakken (Get package) "NVDB Datakatalogen versjon 2.10" til "Andre viktige komponenter\NVDB"
-- [ ] Slett eldste versjon av foregående versjoner (kun 4 versjoner i pakken)
+- [ ] Oppdatering av pakker, klasser, attributter og kodelister med scriptet Dakat2SOSI_1_Objekttyper
+- [ ] Assosiasjoner...
+- [ ] Manuell innsjekk av nye pakker i SOSI-modellregister
+- [ ] Innsjekk av hele grenen "NVDB Datakatalogen" i SOSI-modellregister
 
 ***
 
