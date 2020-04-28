@@ -12,14 +12,20 @@ https://support.microsoft.com/en-us/help/815281/-file-sharing-lock-count-exceede
 - [ ] Kodelisteverdier
 - [ ] Assosiasjoner
 - [ ] Diagrammer - maskinelt
+- [ ] Diagrammer - eksport for gjennomgang
 - [ ] Diagrammer- manuell gjennomgang
-- [ ] Eksportere nye diagrammer
+- [ ] Diagrammer - endelig eksport
+- [ ] Diagrammer - kopiering til O
 - [ ] Eksportere oppdaterte XMI-filer
 - [ ] Dytte XMI-filer og diagrammer opp til Github
+
 
 ***
 
 **SOSI-kopi:**
+- [ ] Utsjekk av hele grenen "NVDB Datakatalogen" i SOSI-modellregister
+
+
 - [ ] Generering av full SOSI-kopi (Scriptet NVDB.Dakat2SOSI 1_Konverter) - [parametre](https://www.evernote.com/shard/s95/nl/10393512/3a6917af-a08a-4cd1-90db-dced7f35ab57))
 - [ ] I Utforsker: Opprett og send **mappen** "Andre viktige komponenter\NVDB\NVDB Datakatalogen versjon 2.10\" til svn (lag en ny tekstfil for å ha innhold i mappen)
 - [ ] Innsjekk av pakkestruktur til SOSI-svn (Scriptet NVDB.VC Add Subpackages)
