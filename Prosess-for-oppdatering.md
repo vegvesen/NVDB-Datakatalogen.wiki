@@ -5,27 +5,29 @@ https://support.microsoft.com/en-us/help/815281/-file-sharing-lock-count-exceede
 
 
 **Original Datakatalog:**
-- [ ] Datatyper
-- [ ] Vegobjekttyper
-- [ ] Egenskapstyper
-- [ ] Kodelister
-- [ ] Kodelisteverdier
-- [ ] Assosiasjoner
-- [ ] Diagrammer - maskinelt
-- [ ] Diagrammer - eksport for gjennomgang
-- [ ] Diagrammer- manuell gjennomgang
-- [ ] Diagrammer - endelig eksport
-- [ ] Diagrammer - kopiering til O
-- [ ] Eksportere oppdaterte XMI-filer
-- [ ] Dytte XMI-filer og diagrammer opp til Github
-
+- [ ]  Datatyper (Scriptet Dakat2UML 1_Datatyper)
+- [ ]  Vegobjekttyper (Scriptet Dakat2UML 2_Objekttyper)
+- [ ]  Egenskapstyper (Scriptet Dakat2UML 3_Egenskapstyper)
+- [ ]  Kodelister (Scriptet Dakat2UML 4_Kodelister)
+- [ ]  Kodelisteverdier (Scriptet Dakat2UML 5_Kodelisteverdier)
+- [ ]  Assosiasjoner (Scriptet Dakat2UML 6_Assosiasjoner)
+- [ ]  Diagrammer - maskinelt (Scriptet Dakat2UML 7_Diagrammer)
+- [ ]  Diagrammer- manuell gjennomgang
+- [ ]  Eksportere nye diagrammer
+- [ ]  Eksportere oppdaterte XMI-filer
+- [ ]  Dytte XMI-filer og diagrammer opp til Github
 
 ***
 
-**SOSI-kopi:**
+**SOSI-versjon:**
 - [ ] Utsjekk av hele grenen "NVDB Datakatalogen" i SOSI-modellregister
-- [ ] Oppdatering av pakker, klasser, attributter og kodelister med scriptet Dakat2SOSI_1_Objekttyper
-- [ ] Assosiasjoner...
+- [ ] Pakker (Scriptet DakatUML2SOSI_1_Pakker)
+- [ ] Klasser (Scriptet DakatUML2SOSI_24_Klasser)
+- [ ] Attributter (Scriptet DakatUML2SOSI_35_Attributter)
+- [ ] Assosiasjoner (Scriptet DakatUML2SOSI_6_Assosiasjoner)
+- [ ] Diagrammer (Scriptet DakatUML2SOSI_7_Diagrammer)
+- [ ] Eksport til XMI-filer for GitHub (Scriptet DakatUML2SOSI_8_XMI)
+
 - [ ] Manuell innsjekk av nye pakker i SOSI-modellregister
 - [ ] Innsjekk av hele grenen "NVDB Datakatalogen" i SOSI-modellregister
 
