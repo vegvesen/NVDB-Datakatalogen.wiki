@@ -25,6 +25,7 @@ https://support.microsoft.com/en-us/help/815281/-file-sharing-lock-count-exceede
 - [ ] Klasser (Scriptet DakatUML2SOSI_24_Klasser)
 - [ ] Attributter (Scriptet DakatUML2SOSI_35_Attributter)
 - [ ] Assosiasjoner (Scriptet DakatUML2SOSI_6_Assosiasjoner)
+- [ ] Legg til nivå for abstrakte klasser (Scriptet DakatUML2SOSI_X_AbstrakteKlasser)
 - [ ] Diagrammer (Scriptet DakatUML2SOSI_7_Diagrammer)
 - [ ] Eksport til XMI-filer for GitHub (Scriptet DakatUML2SOSI_8_XMI)
 
