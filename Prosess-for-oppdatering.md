@@ -36,9 +36,7 @@ https://support.microsoft.com/en-us/help/815281/-file-sharing-lock-count-exceede
 ***
 
 **GML-applikasjonsskjema:**
-- [ ] Kjør script NVDB.GML Generer applikasjonsskjema pr vegobjekttype 
-- [ ] Manuell endring av SOSIFelles.xsd for Vegreferanse pga duplikate egenskaper og kodelister (https://github.com/vegvesen/NVDB-Datakatalogen/issues/3)
-- [ ] Manuell endring av 532.xsd for Vegreferanse pga tomme kodelisteverdier (https://github.com/vegvesen/NVDB-Datakatalogen/issues/4)
+- [ ] Generer GML-applikasjonsskjema for alle pakker (Scriptet DakatUML2SOSI2GML_0_Fellesskjema)
 - [ ] Generer koblingstabeller (csv) vha scriptet DOC Export mapping files
 - [ ] Lag Commit, og dytt til GitHub via GIT Shell
 
