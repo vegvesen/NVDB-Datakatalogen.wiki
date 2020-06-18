@@ -37,7 +37,7 @@ https://support.microsoft.com/en-us/help/815281/-file-sharing-lock-count-exceede
 
 **GML-applikasjonsskjema:**
 - [ ] Generer GML-applikasjonsskjema for alle pakker (Scriptet DakatUML2SOSI2GML_0_Fellesskjema)
-- [ ] Generer koblingstabeller (csv) vha scriptet DOC Export mapping files
+- [ ] Generer koblingstabeller (csv) (Scriptet DakatUML2SOSI_91_CSV)
 - [ ] Lag Commit, og dytt til GitHub via GIT Shell
 
 
