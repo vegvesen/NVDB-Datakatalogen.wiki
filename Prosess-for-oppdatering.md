@@ -26,7 +26,7 @@ https://support.microsoft.com/en-us/help/815281/-file-sharing-lock-count-exceede
 - [ ] Attributter (Scriptet DakatUML2SOSI_35_Attributter)
 - [ ] Doble geometriegenskaper (DakatUML2SOSI_36_Fix_Geometriattributter)
 - [ ] Assosiasjoner (Scriptet DakatUML2SOSI_6_Assosiasjoner)
-- [ ] Legg til nivå for abstrakte klasser (Scriptet DakatUML2SOSI_X_AbstrakteKlasser)
+- [ ] Legg til nivå for abstrakte klasser (Scriptet DakatUML2SOSI_61_AbstrakteKlasser)
 - [ ] Diagrammer (Scriptet DakatUML2SOSI_7_Diagrammer)
 - [ ] Eksport til XMI-filer for GitHub (Scriptet DakatUML2SOSI_8_XMI)
 
