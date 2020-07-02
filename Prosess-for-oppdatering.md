@@ -37,9 +37,11 @@ https://support.microsoft.com/en-us/help/815281/-file-sharing-lock-count-exceede
 
 **GML-applikasjonsskjema:**
 - [ ] Generer GML-applikasjonsskjema for alle pakker (Scriptet DakatUML2SOSI2GML_0_Enkeltskjema)
-- [ ] Generer koblingstabeller (csv) (Scriptet DakatUML2SOSI_91_CSV)
 - [ ] Lag Commit, og dytt til GitHub via GIT Shell
 
+
+**OWL-ontologi:**
+- [ ] Generer OWL-Ontologi for hele modellen (Scriptet NVDB2OWL_0_Kategorier))
 
 **Objektliste ferdigvegsdata:**
 - [ ] Generering av OLFV-SOSI-pakke (Scriptet NVDB.Dakat2SOSI 1_Konverter) - [parametre](https://www.evernote.com/shard/s95/nl/10393512/3a6917af-a08a-4cd1-90db-dced7f35ab57))
