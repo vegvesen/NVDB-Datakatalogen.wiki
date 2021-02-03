@@ -3,12 +3,11 @@ https://support.microsoft.com/en-us/help/815281/-file-sharing-lock-count-exceede
 
 ***
 
-
 **Original Datakatalog:**
 - [ ]  Datatyper (Scriptet Dakat2UML 1_Datatyper)
 - [ ]  Vegobjekttyper (Scriptet Dakat2UML 2_Objekttyper)
 - [ ]  Egenskapstyper (Scriptet Dakat2UML 3_Egenskapstyper)
-- [ ]  Kodelister (Scriptet Dakat2UML 4_Kodelister)
+- [ ]  Kodelister (Scriptet Dakat2UML 4_Kodelister) `NB! Stopper flere ganger og må startes på nytt uten noen forklaring`
 - [ ]  Kodelisteverdier (Scriptet Dakat2UML 5_Kodelisteverdier)
 - [ ]  Assosiasjoner (Scriptet Dakat2UML 6_Assosiasjoner)
 - [ ]  Diagrammer - maskinelt (Scriptet Dakat2UML 7_Diagrammer)
@@ -20,7 +19,6 @@ https://support.microsoft.com/en-us/help/815281/-file-sharing-lock-count-exceede
 ***
 
 **SOSI-versjon:**
-- [ ] Utsjekk av hele grenen "NVDB Datakatalogen" i SOSI-modellregister
 - [ ] Pakker (Scriptet DakatUML2SOSI_1_Pakker)
 - [ ] Klasser (Scriptet DakatUML2SOSI_24_Klasser)
 - [ ] Attributter (Scriptet DakatUML2SOSI_35_Attributter)
@@ -29,9 +27,13 @@ https://support.microsoft.com/en-us/help/815281/-file-sharing-lock-count-exceede
 - [ ] Legg til nivå for abstrakte klasser (Scriptet DakatUML2SOSI_61_AbstrakteKlasser)
 - [ ] Diagrammer (Scriptet DakatUML2SOSI_7_Diagrammer)
 - [ ] Eksport til XMI-filer for GitHub (Scriptet DakatUML2SOSI_8_XMI)
+- [ ] Dytte SOSI-XMI-filer til GitHub
 
-- [ ] Manuell innsjekk av nye pakker i SOSI-modellregister
-- [ ] Innsjekk av hele grenen "NVDB Datakatalogen" i SOSI-modellregister
+- [ ] Endre versjonskontroll fra lokal XMI til SOSI-SVN (NVDB Datakataloge [versjonsnummer]) for hovedpakken NVDB Datakatalogen
+- [ ] Sjekke inn til SVN
+- [ ] Rename og sjekke inn gammel fil NVDB Datakatalogen på SVN til NVDB Datakatalogen [versjonsnummer]
+- [ ] Rename og sjekke inn ny fil som NVDB Datakatalogen på SVN
+- [ ] Endre versjonskontroll tilbake fra SOSI-SVN til lokal XMI for hovedpakken NVDB Datakatalogen
 
 ***
 
@@ -39,9 +41,10 @@ https://support.microsoft.com/en-us/help/815281/-file-sharing-lock-count-exceede
 - [ ] Generer GML-applikasjonsskjema for alle pakker (Scriptet DakatUML2SOSI2GML_0_Enkeltskjema)
 - [ ] Lag Commit, og dytt til GitHub via GIT Shell
 
+**OWL**
+- [ ] Generer OWL (Scriptet NVDB2OWL_0_Kategorier)
+- [ ] Lag Commit, og dytt til GitHub via GIT Shell
 
-**OWL-ontologi:**
-- [ ] Generer OWL-Ontologi for hele modellen (Scriptet NVDB2OWL_0_Kategorier))
 
 **Objektliste ferdigvegsdata:**
 - [ ] Generering av OLFV-SOSI-pakke (Scriptet NVDB.Dakat2SOSI 1_Konverter) - [parametre](https://www.evernote.com/shard/s95/nl/10393512/3a6917af-a08a-4cd1-90db-dced7f35ab57))
