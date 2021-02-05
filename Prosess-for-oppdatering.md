@@ -2,7 +2,6 @@ NB! For å unngå minneproblemer: EA bør være satt til å bruke JEt 4.0, og Ma
 https://support.microsoft.com/en-us/help/815281/-file-sharing-lock-count-exceeded-error-message-during-large-transacti
 
 ***
-
 **Original Datakatalog:**
 - [ ]  Datatyper (Scriptet Dakat2UML 1_Datatyper)
 - [ ]  Vegobjekttyper (Scriptet Dakat2UML 2_Objekttyper)
@@ -19,6 +18,7 @@ https://support.microsoft.com/en-us/help/815281/-file-sharing-lock-count-exceede
 ***
 
 **SOSI-versjon:**
+- [ ] NB! Pass på at _AbstrakteKlasser ligger direkte under NVDB, ikke under NVDB Datakatalogen. Ellers blir den sletta automatisk!
 - [ ] Pakker (Scriptet DakatUML2SOSI_1_Pakker)
 - [ ] Klasser (Scriptet DakatUML2SOSI_24_Klasser)
 - [ ] Attributter (Scriptet DakatUML2SOSI_35_Attributter)
@@ -26,25 +26,32 @@ https://support.microsoft.com/en-us/help/815281/-file-sharing-lock-count-exceede
 - [ ] Assosiasjoner (Scriptet DakatUML2SOSI_6_Assosiasjoner)
 - [ ] Legg til nivå for abstrakte klasser (Scriptet DakatUML2SOSI_61_AbstrakteKlasser)
 - [ ] Diagrammer (Scriptet DakatUML2SOSI_7_Diagrammer)
+- [ ] Legg _AbstrakteKlasser under NVDB Datakatalogen, så den inngår i XMI-eksport og subversion-pakka
 - [ ] Eksport til XMI-filer for GitHub (Scriptet DakatUML2SOSI_8_XMI)
+- [ ] Sjekk eksport av oppdatert XMI for Abstrakte klasser
 - [ ] Dytte SOSI-XMI-filer til GitHub
+
 
 - [ ] Endre versjonskontroll fra lokal XMI til SOSI-SVN (NVDB Datakataloge [versjonsnummer]) for hovedpakken NVDB Datakatalogen
 - [ ] Sjekke inn til SVN
 - [ ] Rename og sjekke inn gammel fil NVDB Datakatalogen på SVN til NVDB Datakatalogen [versjonsnummer]
 - [ ] Rename og sjekke inn ny fil som NVDB Datakatalogen på SVN
 - [ ] Endre versjonskontroll tilbake fra SOSI-SVN til lokal XMI for hovedpakken NVDB Datakatalogen
+- [ ] Flytt _AbstrakteKlasser tilbake til direkte under NVDB, ikke under NVDB Datakatalogen
 
 ***
 
 **GML-applikasjonsskjema:**
-- [ ] Generer GML-applikasjonsskjema for alle pakker (Scriptet DakatUML2SOSI2GML_0_Enkeltskjema)
+
+- [ ] Flytt problempakker til egen pakke: Dokumentasjon og Kommentar.
+- [ ] Velg pakken NVDB Dataktalogen og generer GML-applikasjonsskjema for alle pakker (Scriptet DakatUML2SOSI2GML_0_Enkeltskjema)
+- [ ] Manuell generering for Dokumentasjon og Kommentar
+- [ ] Sjekk validering
 - [ ] Lag Commit, og dytt til GitHub via GIT Shell
 
 **OWL**
 - [ ] Generer OWL (Scriptet NVDB2OWL_0_Kategorier)
 - [ ] Lag Commit, og dytt til GitHub via GIT Shell
-
 
 **Objektliste ferdigvegsdata:**
 - [ ] Generering av OLFV-SOSI-pakke (Scriptet NVDB.Dakat2SOSI 1_Konverter) - [parametre](https://www.evernote.com/shard/s95/nl/10393512/3a6917af-a08a-4cd1-90db-dced7f35ab57))
