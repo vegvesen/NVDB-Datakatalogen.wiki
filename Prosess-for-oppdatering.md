@@ -53,13 +53,21 @@ https://support.microsoft.com/en-us/help/815281/-file-sharing-lock-count-exceede
 - [ ] Generer OWL (Scriptet NVDB2OWL_0_Kategorier)
 - [ ] Lag Commit, og dytt til GitHub via GIT Shell
 
-**Objektliste ferdigvegsdata:**
-- [ ] Generering av OLFV-SOSI-pakke (Scriptet NVDB.Dakat2SOSI 1_Konverter) - [parametre](https://www.evernote.com/shard/s95/nl/10393512/3a6917af-a08a-4cd1-90db-dced7f35ab57))
+**Produktspesifikasjoner ut fra kategori**
+- [ ] Generering av kategorivise pakker med tilhørende klasser (Scriptet DakatUML2SOSIPS_1_Klasser_i_kategorier)
+- [ ] Innsnevring av egenskaper og tillatte verdier ut fra koblingstabeller (Scriptet DakatUML2SOSIPS_2_Egenskaper_og_verdier)
+- [ ] Opprydding i arv og assosiasjoner (Scriptet DakatUML2SOSIPS_3_Arv_og_assosiasjoner)
+- [ ] Export av XMI og generering av GML-skjema
+
+
 - [ ] Innsjekk av pakke til SOSI-svn (SOSI Del 3\Statens vegvesen\ObjektlisteFerdigvegsdata\ObjektlisteFerdigvegsdata_V400.xmi)
 - [ ] Importer pakke til "SOSI Del 3\Statens vegvesen\ObjektlisteFerdigvegsdata" 
 - [ ] Slett eldste versjon av foregående versjoner (kun 4 versjoner i pakken)
 - [ ] Importer pakken til ShapeChange, og generer GML-Applikasjonsskjema
 - [ ] Kopier GML-Applikasjonsskjema til korrekt mappe
+
+
+
 - [ ] Lag Commit, og dytt til GitHub via GIT Shell
 
 
