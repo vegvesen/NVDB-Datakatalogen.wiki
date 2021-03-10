@@ -50,7 +50,9 @@ https://support.microsoft.com/en-us/help/815281/-file-sharing-lock-count-exceede
 - [ ] Lag Commit, og dytt til GitHub via GIT Shell
 
 **OWL**
-- [ ] Generer OWL (Scriptet NVDB2OWL_0_Kategorier)
+- [ ] Generer NVDB-OTL (Scriptet NVDB2OWL_0_KunOTL)
+- [ ] Generer Kategori-ontologi (Scriptet NVDB2OWL_1_Vegobjekttypekategorier)
+- [ ] Generer Kategorivise OTL (Pythonscriptet nvdbKategoriOTL.py)
 - [ ] Lag Commit, og dytt til GitHub via GIT Shell
 
 **Produktspesifikasjoner ut fra kategori**
