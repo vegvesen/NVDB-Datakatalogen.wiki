@@ -31,7 +31,7 @@ https://support.microsoft.com/en-us/help/815281/-file-sharing-lock-count-exceede
 - [ ] Sjekk eksport av oppdatert XMI for Abstrakte klasser
 - [ ] Dytte SOSI-XMI-filer til GitHub
 
-
+**SOSI-versjon i SOSI-modellregister:**
 - [ ] Endre versjonskontroll fra lokal XMI til SOSI-SVN (NVDB Datakataloge [versjonsnummer]) for hovedpakken NVDB Datakatalogen
 - [ ] Sjekke inn til SVN
 - [ ] Rename og sjekke inn gammel fil NVDB Datakatalogen på SVN til NVDB Datakatalogen [versjonsnummer]
@@ -39,21 +39,16 @@ https://support.microsoft.com/en-us/help/815281/-file-sharing-lock-count-exceede
 - [ ] Endre versjonskontroll tilbake fra SOSI-SVN til lokal XMI for hovedpakken NVDB Datakatalogen
 - [ ] Flytt _AbstrakteKlasser tilbake til direkte under NVDB, ikke under NVDB Datakatalogen
 
-***
-
 **GML-applikasjonsskjema:**
-
 - [ ] Flytt problempakker til egen pakke: Dokumentasjon og Kommentar.
 - [ ] Velg pakken NVDB Dataktalogen og generer GML-applikasjonsskjema for alle pakker (Scriptet DakatUML2SOSI2GML_0_Enkeltskjema)
 - [ ] Manuell generering for Dokumentasjon og Kommentar. `NB! Lar seg ikke gjøre, ukjent årsak.`
 - [ ] Sjekk validering
-- [ ] Lag Commit, og dytt til GitHub via GIT Shell
+- [ ] Lag Commit, og dytt til GitHub 
 
 **OWL**
-- [ ] Generer NVDB-OTL (Scriptet NVDB2OWL_0_KunOTL)
-- [ ] Generer Kategori-ontologi (Scriptet NVDB2OWL_1_Vegobjekttypekategorier)
-- [ ] Generer Kategorivise OTL (Pythonscriptet nvdbKategoriOTL.py)
-- [ ] Lag Commit, og dytt til GitHub via GIT Shell
+- [ ] Generer OWL (Scriptet NVDB2OWL_0_Kategorier)
+- [ ] Lag Commit, og dytt til GitHub
 
 **Produktspesifikasjoner ut fra kategori**
 - [ ] Generering av kategorivise pakker med tilhørende klasser (Scriptet DakatUML2SOSIPS_1_Klasser_i_kategorier)
@@ -61,22 +56,6 @@ https://support.microsoft.com/en-us/help/815281/-file-sharing-lock-count-exceede
 - [ ] Opprydding i arv og assosiasjoner (Scriptet DakatUML2SOSIPS_3_Arv_og_assosiasjoner)
 - [ ] Export av XMI og generering av GML-skjema
 
-
-- [ ] Innsjekk av pakke til SOSI-svn (SOSI Del 3\Statens vegvesen\ObjektlisteFerdigvegsdata\ObjektlisteFerdigvegsdata_V400.xmi)
-- [ ] Importer pakke til "SOSI Del 3\Statens vegvesen\ObjektlisteFerdigvegsdata" 
-- [ ] Slett eldste versjon av foregående versjoner (kun 4 versjoner i pakken)
 - [ ] Importer pakken til ShapeChange, og generer GML-Applikasjonsskjema
 - [ ] Kopier GML-Applikasjonsskjema til korrekt mappe
-
-
-
-- [ ] Lag Commit, og dytt til GitHub via GIT Shell
-
-
-
-
-
-
-
-
-
+- [ ] Lag Commit, og dytt til GitHub
