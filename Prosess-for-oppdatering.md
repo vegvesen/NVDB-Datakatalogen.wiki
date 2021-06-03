@@ -18,16 +18,16 @@ https://support.microsoft.com/en-us/help/815281/-file-sharing-lock-count-exceede
 ***
 
 **SOSI-versjon:**
-- [ ] NB! Pass på at _AbstrakteKlasser ligger direkte under NVDB, ikke under NVDB Datakatalogen. Ellers blir den sletta automatisk!
-- [ ] Pakker (Scriptet DakatUML2SOSI_1_Pakker)
-- [ ] Klasser (Scriptet DakatUML2SOSI_24_Klasser)
-- [ ] Attributter (Scriptet DakatUML2SOSI_35_Attributter)
-- [ ] Doble geometriegenskaper (DakatUML2SOSI_36_Fix_Geometriattributter)
-- [ ] Assosiasjoner (Scriptet DakatUML2SOSI_6_Assosiasjoner)
-- [ ] Legg til nivå for abstrakte klasser (Scriptet DakatUML2SOSI_61_AbstrakteKlasser)
-- [ ] Diagrammer (Scriptet DakatUML2SOSI_7_Diagrammer)
+- [ ] NB! Pass på at `_AbstrakteKlasser` ligger direkte under NVDB, ikke under NVDB Datakatalogen. Ellers blir den sletta automatisk!
+- [ ] Pakker (Scriptet `DakatUML2SOSI_1_Pakker`)
+- [ ] Klasser (Scriptet `DakatUML2SOSI_24_Klasser`)
+- [ ] Attributter (Scriptet `DakatUML2SOSI_35_Attributter`)
+- [ ] Doble geometriegenskaper (Scriptet `DakatUML2SOSI_36_Fix_Geometriattributter`)
+- [ ] Assosiasjoner (Scriptet `DakatUML2SOSI_6_Assosiasjoner`)
+- [ ] Legg til nivå for abstrakte klasser (Scriptet `DakatUML2SOSI_61_AbstrakteKlasser`)
+- [ ] Diagrammer (Scriptet `DakatUML2SOSI_7_Diagrammer`)
 - [ ] Legg _AbstrakteKlasser under NVDB Datakatalogen, så den inngår i XMI-eksport og subversion-pakka
-- [ ] Eksport til XMI-filer for GitHub (Scriptet DakatUML2SOSI_8_XMI)
+- [ ] Eksport til XMI-filer for GitHub (Scriptet `DakatUML2SOSI_8_XMI`)
 - [ ] Sjekk eksport av oppdatert XMI for Abstrakte klasser
 - [ ] Dytte SOSI-XMI-filer til GitHub
 
@@ -41,21 +41,26 @@ https://support.microsoft.com/en-us/help/815281/-file-sharing-lock-count-exceede
 
 **GML-applikasjonsskjema:**
 - [ ] Flytt problempakker til egen pakke: Dokumentasjon og Kommentar.
-- [ ] Velg pakken NVDB Dataktalogen og generer GML-applikasjonsskjema for alle pakker (Scriptet DakatUML2SOSI2GML_0_Enkeltskjema)
-- [ ] Manuell generering for Dokumentasjon og Kommentar. `NB! Lar seg ikke gjøre, ukjent årsak.`
+- [ ] Velg pakken NVDB Dataktalogen og generer GML-applikasjonsskjema for alle pakker (Scriptet `DakatUML2SOSI2GML_0_Enkeltskjema`)
+- [ ] Manuell generering for Dokumentasjon og Kommentar. **NB! Lar seg ikke gjøre, ukjent årsak.**
 - [ ] Sjekk validering
 - [ ] Lag Commit, og dytt til GitHub 
 
 **OWL**
-- [ ] Generer OWL (Scriptet NVDB2OWL_0_Kategorier)
+- [ ] Generer OTL (Scriptet `NVDB2OWL_0_KunOTL`)
+- [ ] Sjekk syntaksfeil: Spesielt linjeskift for `tv16255`
+- [ ] Generer vegobjekttypekategorier (Scriptet `NVDB2OWL_1_Vegobjekttypekategorier`)
+- [ ] Generer kategorivise OTL (utenfor EA, Pythonscriptet `nvdbKategoriOTL.py`)
 - [ ] Lag Commit, og dytt til GitHub
 
 **Produktspesifikasjoner ut fra kategori**
-- [ ] Generering av kategorivise pakker med tilhørende klasser (Scriptet DakatUML2SOSIPS_1_Klasser_i_kategorier)
-- [ ] Innsnevring av egenskaper og tillatte verdier ut fra koblingstabeller (Scriptet DakatUML2SOSIPS_2_Egenskaper_og_verdier)
-- [ ] Opprydding i arv og assosiasjoner (Scriptet DakatUML2SOSIPS_3_Arv_og_assosiasjoner)
-- [ ] Export av XMI og generering av GML-skjema
-
-- [ ] Importer pakken til ShapeChange, og generer GML-Applikasjonsskjema
-- [ ] Kopier GML-Applikasjonsskjema til korrekt mappe
+- [ ] Opprett ny hovedpakke under "SOSI Produktspesifikasjoner" (lokalt)
+- [ ] Generering av kategorivise pakker med tilhørende klasser (Scriptet `DakatUML2SOSIPS_1_Klasser_i_kategorier`)
+- [ ] Innsnevring av egenskaper og tillatte verdier ut fra koblingstabeller (Scriptet `DakatUML2SOSIPS_2_Egenskaper_og_verdier`)
+- [ ] Opprydding i arv og assosiasjoner (Scriptet `DakatUML2SOSIPS_3_Arv_og_assosiasjoner`)
+- [ ] Export av XMI og generering av GML-skjema (Scriptet `DakatUML2SOSIPS_4_XMI_og_GML`)
 - [ ] Lag Commit, og dytt til GitHub
+- [ ] Sjekk ut pakken `SOSI Produktspesifiasjoner\Statens vegvesen\ObjektlisteFerdigvegsdata`
+- [ ] Flytt den nye hovedpakken til SVN-pakken
+- [ ] Sjekke inn til SVN
+
