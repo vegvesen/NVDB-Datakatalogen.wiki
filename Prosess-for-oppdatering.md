@@ -3,13 +3,13 @@ https://support.microsoft.com/en-us/help/815281/-file-sharing-lock-count-exceede
 
 ***
 **Original Datakatalog:**
-- [ ]  Datatyper (Scriptet Dakat2UML 1_Datatyper)
-- [ ]  Vegobjekttyper (Scriptet Dakat2UML 2_Objekttyper)
-- [ ]  Egenskapstyper (Scriptet Dakat2UML 3_Egenskapstyper)
-- [ ]  Kodelister (Scriptet Dakat2UML 4_Kodelister) `NB! Stopper flere ganger og må startes på nytt uten noen forklaring`
-- [ ]  Kodelisteverdier (Scriptet Dakat2UML 5_Kodelisteverdier)
-- [ ]  Assosiasjoner (Scriptet Dakat2UML 6_Assosiasjoner)
-- [ ]  Diagrammer - maskinelt (Scriptet Dakat2UML 7_Diagrammer)
+- [ ]  Datatyper (Scriptet `Dakat2UML 1_Datatyper`)
+- [ ]  Vegobjekttyper (Scriptet `Dakat2UML 2_Objekttyper`)
+- [ ]  Egenskapstyper (Scriptet `Dakat2UML 3_Egenskapstyper`)
+- [ ]  Kodelister (Scriptet `Dakat2UML 4_Kodelister`) **NB! Stopper flere ganger og må startes på nytt uten noen forklaring**
+- [ ]  Kodelisteverdier (Scriptet `Dakat2UML 5_Kodelisteverdier`)
+- [ ]  Assosiasjoner (Scriptet `Dakat2UML 6_Assosiasjoner`)
+- [ ]  Diagrammer - maskinelt (Scriptet `Dakat2UML 7_Diagrammer`)
 - [ ]  Diagrammer- manuell gjennomgang
 - [ ]  Eksportere nye diagrammer
 - [ ]  Eksportere oppdaterte XMI-filer
