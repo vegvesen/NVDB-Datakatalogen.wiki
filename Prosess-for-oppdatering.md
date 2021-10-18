@@ -47,6 +47,7 @@ https://support.microsoft.com/en-us/help/815281/-file-sharing-lock-count-exceede
 - [ ] Manuell generering for Dokumentasjon og Kommentar. **NB! Lar seg ikke gjøre, ukjent årsak.**
 - [ ] Sjekk validering
 - [ ] Lag Commit, og dytt til GitHub 
+- [ ] Flytt problempakker tilbake til NVDB Datakatalogen: Dokumentasjon og Kommentar.
 
 **OWL**
 - [ ] Generer OTL (Scriptet `NVDB2OWL_0_KunOTL`)
