@@ -12,6 +12,7 @@ https://support.microsoft.com/en-us/help/815281/-file-sharing-lock-count-exceede
 - [ ]  Diagrammer - maskinelt (Scriptet `Dakat2UML 7_Diagrammer`)
 - [ ]  Diagrammer- manuell gjennomgang
 - [ ]  Eksportere nye diagrammer
+- [ ]  Sette opp versjonshåndtering og korrekt XMI-fil for nye objekttyper
 - [ ]  Eksportere oppdaterte XMI-filer
 - [ ]  Dytte XMI-filer og diagrammer opp til Github
 
@@ -32,7 +33,7 @@ https://support.microsoft.com/en-us/help/815281/-file-sharing-lock-count-exceede
 - [ ] Dytte SOSI-XMI-filer til GitHub
 
 **SOSI-versjon i SOSI-modellregister:**
-- [ ] Endre versjonskontroll fra lokal XMI til SOSI-SVN (NVDB Datakataloge [versjonsnummer]) for hovedpakken NVDB Datakatalogen
+- [ ] Endre versjonskontroll fra lokal XMI til SOSI-SVN (NVDB Datakatalogen [versjonsnummer]) for hovedpakken NVDB Datakatalogen
 - [ ] Sjekke inn til SVN
 - [ ] Rename og sjekke inn gammel fil NVDB Datakatalogen på SVN til NVDB Datakatalogen [versjonsnummer]
 - [ ] Rename og sjekke inn ny fil som NVDB Datakatalogen på SVN
@@ -59,6 +60,7 @@ https://support.microsoft.com/en-us/help/815281/-file-sharing-lock-count-exceede
 - [ ] Innsnevring av egenskaper og tillatte verdier ut fra koblingstabeller (Scriptet `DakatUML2SOSIPS_2_Egenskaper_og_verdier`)
 - [ ] Opprydding i arv og assosiasjoner (Scriptet `DakatUML2SOSIPS_3_Arv_og_assosiasjoner`)
 - [ ] Export av XMI og generering av GML-skjema (Scriptet `DakatUML2SOSIPS_4_XMI_og_GML`)
+- [ ] Sjekk validering `NB! Fjern skjema for abstrakte klasser og SOSI Felles dersom de er med. Skal ikke være med!`
 - [ ] Lag Commit, og dytt til GitHub
 - [ ] Sjekk ut pakken `SOSI Produktspesifiasjoner\Statens vegvesen\ObjektlisteFerdigvegsdata`
 - [ ] Flytt den nye hovedpakken til SVN-pakken
