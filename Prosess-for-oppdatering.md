@@ -26,6 +26,7 @@ https://support.microsoft.com/en-us/help/815281/-file-sharing-lock-count-exceede
 - [ ] Doble geometriegenskaper (Scriptet `DakatUML2SOSI_36_Fix_Geometriattributter`)
 - [ ] Assosiasjoner (Scriptet `DakatUML2SOSI_6_Assosiasjoner`)
 - [ ] Legg til nivå for abstrakte klasser (Scriptet `DakatUML2SOSI_61_AbstrakteKlasser`)
+- [ ] Sjekk resultat og kjør eventuelt scriptene  `DakatUML2SOSI_6_Assosiasjoner` og `DakatUML2SOSI_61_AbstrakteKlasser` på nytt!
 - [ ] Diagrammer (Scriptet `DakatUML2SOSI_7_Diagrammer`)
 - [ ] Legg _AbstrakteKlasser under NVDB Datakatalogen, så den inngår i XMI-eksport og subversion-pakka
 - [ ] Eksport til XMI-filer for GitHub (Scriptet `DakatUML2SOSI_8_XMI`)
