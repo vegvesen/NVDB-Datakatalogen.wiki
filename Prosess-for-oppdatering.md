@@ -45,7 +45,7 @@ https://support.microsoft.com/en-us/help/815281/-file-sharing-lock-count-exceede
 
 **GML-applikasjonsskjema:**
 - [ ] Flytt problempakker til egen pakke: Dokumentasjon og Kommentar.
-- [ ] Velg pakken NVDB Dataktalogen og generer GML-applikasjonsskjema for alle pakker (Scriptet `DakatUML2SOSI2GML_0_Enkeltskjema`)
+- [ ] Velg pakken NVDB Datakatalogen og generer GML-applikasjonsskjema for alle pakker (Scriptet `DakatUML2SOSI2GML_0_Enkeltskjema`)
 - [ ] Manuell generering for Dokumentasjon og Kommentar. **NB! Lar seg ikke gjøre, ukjent årsak.**
 - [ ] Sjekk validering
 - [ ] Lag Commit, og dytt til GitHub 
