@@ -36,8 +36,10 @@ https://support.microsoft.com/en-us/help/815281/-file-sharing-lock-count-exceede
 **SOSI-versjon i SOSI-modellregister:**
 - [ ] Endre versjonskontroll fra lokal XMI til SOSI-SVN (NVDB Datakatalogen [versjonsnummer]) for hovedpakken NVDB Datakatalogen
 - [ ] Sjekke inn til SVN
-- [ ] Rename og sjekke inn gammel fil NVDB Datakatalogen på SVN til NVDB Datakatalogen [versjonsnummer]
-- [ ] Rename og sjekke inn ny fil som NVDB Datakatalogen på SVN
+- [ ] Lag kopi av gammel 'NVDB Datakatalogen.xml' til 'NVDB Datakatalogen [versjonsnummer]' og sjekk inn på SVN
+- [ ] Slette gammel 'NVDB Datakatalogen.xml' og sjekk inn på SVN
+- [ ] Lag kopi av ny 'NVDB Datakatalogen [versjonsnummer].xml' til 'NVDB Datakatalogen.xml' og sjekk inn på SVN
+- [ ] Slette 'NVDB Datakatalogen [versjonsnummer].xml' og sjekk inn på SVN
 - [ ] Endre versjonskontroll tilbake fra SOSI-SVN til lokal XMI for hovedpakken NVDB Datakatalogen
 - [ ] Flytt _AbstrakteKlasser tilbake til direkte under NVDB, ikke under NVDB Datakatalogen
 
