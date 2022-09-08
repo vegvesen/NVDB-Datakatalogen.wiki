@@ -1,7 +1,13 @@
-NB! For å unngå minneproblemer: EA bør være satt til å bruke JEt 4.0, og MaxLocksPerFile i Registry bør være juster opp til f.eks. 25000.
+NB! For å unngå minneproblemer med EA 15: EA bør være satt til å bruke JEt 4.0, og MaxLocksPerFile i Registry bør være juster opp til f.eks. 25000.
 https://support.microsoft.com/en-us/help/815281/-file-sharing-lock-count-exceeded-error-message-during-large-transacti
 
 ***
+**Forberedelser**
+
+Siste versjon av NVDB Datakatalogen i Accessformat må ligge på angitt mappe (f.eks C:\DATA\GitHub\vegvesen\NVDB-Datakatalogen\Access\) og med angitt navn (f.eks. NVDB_Datakatalogen_V229.mdb). Navn og versjonsangivelse må oppdateres i scriptet `NVDB._parametre`).
+- [ ] Kopier Accessbase til riktig mappe, med korrekt navn 
+- [ ] Angi korrekt versjonsnummer i parametrene `FC_version` og `FC_db` i scriptet `NVDB._parametre`
+
 **Original Datakatalog:**
 - [ ]  Datatyper (Scriptet `Dakat2UML 1_Datatyper`)
 - [ ]  Vegobjekttyper (Scriptet `Dakat2UML 2_Objekttyper`)
