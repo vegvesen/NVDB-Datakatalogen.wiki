@@ -3,9 +3,10 @@ Oversikt over programvare og tilganger som kreves for å kjøre prosessene og op
 # Programvare for kjøring av prosessene:
 
 ## Enterprise Architect 
-Selve UML-programvaren. Kreves for å arbeide med UML-modellene, og for å kjøre VBScript for de ulike prosesstrinnene. 
-Anbefaler minimum versjon 15, men siste versjon av EA-prosjektet er tilrettelagt for versjon 16.
+Enterprise Architect er den sentrale komponenten i prosessen. Programvaren er nødvendig for å arbeide med UML-modellene, og for å kjøre de fleste prosesstrinnene vha integrerte VBScript. Enterprise Architect benyttes til UML-modellering av geografisk informasjon både internasjonalt i ISO og OGC, på Europeisk nivå innen INSPIRE, og på nasjonalt nivå innen SOSI-standardisering. Det er derfor den naturlige og mest hensiktsmessige UML-pgogramvaren også for dette arbeidet. 
 
+Hovedprosjektet for NVDB Datakatalogen er pr nå tilrettelagt for versjon 16 av Enterprise Architect.
+Sparx Systems sin hovedside for Enterprise Architect versjon 16: https://sparxsystems.com/products/ea/16.0/index.html
 
 ## ShapeChange (siste versjon)
 
