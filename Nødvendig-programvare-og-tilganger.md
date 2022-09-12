@@ -17,7 +17,7 @@ Innstillinger i ShapeChange... ref mappen Config.
 
 
 ## Python
-For kjøring av siste script (trinn 8) under OWL-tilrettelegging. 
+Et miljø for kjøring av Pyhtoncript er nødvendig for kjøring av siste script (trinn 8) under OWL-tilrettelegging. 
 
 # Programvare og tilganger for oppdatering av repositories:
 
