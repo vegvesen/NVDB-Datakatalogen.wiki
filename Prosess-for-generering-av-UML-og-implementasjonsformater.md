@@ -4,6 +4,7 @@ https://support.microsoft.com/en-us/help/815281/-file-sharing-lock-count-exceede
 ***
 **Forberedelser**
 - [ ] Kopier denne siden til et GitHub issue, for oppfølgning
+
 Siste versjon av NVDB Datakatalogen i Accessformat må ligge på angitt mappe (f.eks C:\DATA\GitHub\vegvesen\NVDB-Datakatalogen\Access\) og med angitt navn (f.eks. NVDB_Datakatalogen_V229.mdb). Navn og versjonsangivelse må oppdateres i scriptet `NVDB._parametre`).
 - [ ] Kopier Accessbase til riktig mappe, med korrekt navn 
 - [ ] Angi korrekt versjonsnummer i parametrene `FC_version` og `FC_db` i scriptet `NVDB._parametre`
