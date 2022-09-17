@@ -32,8 +32,11 @@ Den lokale klonen av [GitHub-repositoriet](https://github.com/vegvesen/NVDB-Data
 I tillegg kreves skrivetilgang til GitHub-repositioriet og til BitBucket-repositoriet som danner grunnlag for publisering av ontologiene. 
 
 ## Subversion 
-SOSI-modellregister er pr nå basert på versjonshåndtering med Subversion. For oppdatering av modellregisteret (trinn 9 og 13) er dederfor behov for SVN-programvare.
-Et eksempel på en god klientprogramvare er [TortoiseSVN](https://tortoisesvn.net/). Andre klienter fungerer sikkert like bra, eller bedre. 
+SOSI-modellregister er pr nå basert på versjonshåndtering med Subversion. For oppdatering av modellregisteret (trinn 9 og 13) er det derfor behov for SVN-programvare.Et eksempel på en god klientprogramvare er [TortoiseSVN](https://tortoisesvn.net/). Andre klienter fungerer sikkert like bra, eller bedre. 
+
+Beskrivelse for å sette opp lokal klone av SOSI-Modellregister finnes på http://sosi.geonorge.no/veiledere/installasjonsveileder/index.html
+Den lokale klonen av SOSI-modellregisteret  bør lagres i henhold til angitt [oppsett](https://github.com/vegvesen/NVDB-Datakatalogen/wiki/Oppsett), det vil si under `C:\DATA\Subversion\SOSI Modell\` for mest  mulig friksjonsfri kjøring. 
+I tillegg kreves skrivetilgang til SOSI-Modellregister - se http://sosi.geonorge.no/veiledere/installasjonsveileder/index.html#_lese_og_skrivetilgang_i_svn.
 
 # Anbefalt programvare for kontroll av ontologier
 ## OWL-editor
