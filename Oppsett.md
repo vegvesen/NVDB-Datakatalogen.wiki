@@ -23,8 +23,11 @@ Korrekt versjon for NVDB Datakatalogen, samt korrekt sti til Access-databasen m�
 # ShapeChange
 ShapeChange er et Java-basert program, som krever en JAVA Runtime Engine (JRE) for å kjøre. 
 Miljøvariabel for JRE må være satt på maskinen, og navnet må samsvare med parameteren `JRE` i samlescriptet [`NVDB._parametre`](https://github.com/vegvesen/NVDB-Datakatalogen/blob/master/Script/_parametre.vbs):
+
 `const JRE ="JAVA"`
+
 Korrekt sti og versjonert hovedfil for ShapeChange må samsvare med parameteren `ShCh`i samlescriptet [`NVDB._parametre`](https://github.com/vegvesen/NVDB-Datakatalogen/blob/master/Script/_parametre.vbs):
+
 `const ShCh ="C:\Programfiler\ShapeChange-2.11.0\ShapeChange-2.11.0.jar"`
 
 Videre er innstillinger for selve ShapeChange angitt i filen `ShapeChangeConfiguration.xml`, som ligger i mappen [`SC\config`](https://github.com/vegvesen/NVDB-Datakatalogen/tree/master/SC/config). 
