@@ -27,7 +27,7 @@ Miljøvariabel for JRE må være satt på maskinen, og navnet må samsvare med p
 Korrekt sti og versjonert hovedfil for ShapeChange må samsvare med parameteren `ShCh`i samlescriptet [`NVDB._parametre`](https://github.com/vegvesen/NVDB-Datakatalogen/blob/master/Script/_parametre.vbs):
 `const ShCh ="C:\Programfiler\ShapeChange-2.11.0\ShapeChange-2.11.0.jar"`
 
-Videre er innstiller for selve ShapeChange angitt i filen `ShapeChangeConfiguration.xml`, som ligger i mappen [`SC\config`](https://github.com/vegvesen/NVDB-Datakatalogen/tree/master/SC/config). 
+Videre er innstillinger for selve ShapeChange angitt i filen `ShapeChangeConfiguration.xml`, som ligger i mappen [`SC\config`](https://github.com/vegvesen/NVDB-Datakatalogen/tree/master/SC/config). 
 > NB! I denne filen er det flere innstillinger som viser til områder under `C:\DATA\GitHub\vegvesen\NVDB-Datakatalogen`. 
 
 Navnet på `inputFile` i filen `ShapeChangeConfiguration.xml` må samsvare med parameteren `scProject` i samlescriptet [`NVDB._parametre`](https://github.com/vegvesen/NVDB-Datakatalogen/blob/master/Script/_parametre.vbs):
