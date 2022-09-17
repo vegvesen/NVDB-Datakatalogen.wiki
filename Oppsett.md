@@ -1,7 +1,7 @@
 Oppsett av programvare og innstillinger for kjøring av prosessene
 
 # Lokal klone av GitHub-repo for NVDB Datakatalogen
-Alle script ligger lagret på GitHub-repositoriet for NVDB Datakatalogen: https://github.com/vegvesen/NVDB-Datakatalogen. En lokal klone av dette repositoriet er nødvendig for kjøring. For enklest mulig kjøring av prosessene anbefales på det sterkeste å bruke samme lokale sti som har vært brukt i utviklingen: `C:\DATA\GitHub\vegvesen\NVDB-Datakatalogen`.
+Alle nødvendige filer ligger lagret på GitHub-repositoriet for NVDB Datakatalogen: https://github.com/vegvesen/NVDB-Datakatalogen. En lokal klone av dette repositoriet er nødvendig for kjøring. For enklest mulig kjøring av prosessene anbefales på det sterkeste å bruke samme lokale sti som har vært brukt i utviklingen: `C:\DATA\GitHub\vegvesen\NVDB-Datakatalogen`.
 
 # Lokal klone av SOSI-Modellregister
 I trinnene 9 og 13 oppdateres SOSI-Modellregister sitt Subversionrepository. En lokal klone av dette repositoriet er nødvendig. For enklest mulig kjøring av prosessene anbefales på det sterkeste å bruke samme lokale sti som har vært brukt i utviklingen: `C:\DATA\Subversion\SOSI Modell\`. 
