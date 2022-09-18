@@ -38,7 +38,11 @@ Beskrivelse for å sette opp lokal klone av SOSI-Modellregister finnes på http:
 Den lokale klonen av SOSI-modellregisteret  bør lagres i henhold til angitt [oppsett](https://github.com/vegvesen/NVDB-Datakatalogen/wiki/Oppsett), det vil si under `C:\DATA\Subversion\SOSI Modell\` for mest  mulig friksjonsfri kjøring. 
 I tillegg kreves skrivetilgang til SOSI-Modellregister - se http://sosi.geonorge.no/veiledere/installasjonsveileder/index.html#_lese_og_skrivetilgang_i_svn.
 
-# Anbefalt programvare for kontroll av ontologier
-## OWL-editor
+# Anbefalt programvare for kontroll av filer
+## XML-Editor for GML-skjema
+Det anbefales å bruke en XML-Editor for kontroll (validering) av GML-skjemaene. To gode programvarer er [Oxygen XML Editor](https://www.oxygenxml.com/) og [Altova XML Spy](https://www.altova.com/xmlspy-xml-editor). 
+
+
+## OWL-editor for OWL-ontologier
 Det anbefales å bruke en OWL-editor for kontroll av genererte ontologier. En mye brukt gratisprogramvare er [Protege](https://protege.stanford.edu/). [TopBraid Composer](https://archive.topquadrant.com/topbraid-composer-install/) er et kommersielt alternativ, der det finnes en gratisversjon med begrenset funksjonalitet. TopBraid Composer er noe strengere på valdering av ontologier, mens Protege er mer intuitiv. Det kan gjerne være nyttig å ha begge tilgjengelig. 
 
