@@ -92,7 +92,7 @@ I EA:
 - [ ] 11.1 Eksport av XMI og generering av GML-skjema (Scriptet `DakatUML2SOSIPS_4_XMI_og_GML`)
 - [ ] 11.2 Sjekk validering `NB! Fjern skjema for abstrakte klasser og SOSI Felles dersom de er med. Skal ikke være med!`
 - [ ] 11.4 Lag commit, og dytt til GitHub
-- [ ] 12.1 Sjekk ut pakken `SOSI Produktspesifiasjoner\Statens vegvesen\ObjektlisteFerdigvegsdata`
+- [ ] 12.1 Sjekk ut pakken `SOSI Produktspesifikasjoner\Statens vegvesen\ObjektlisteFerdigvegsdata`
 - [ ] 12.2 Flytt den nye hovedpakken til SVN-pakken
 - [ ] 12.3 Sjekk inn til SVN
 
