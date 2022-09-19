@@ -86,7 +86,7 @@ I EA:
 
 **10.-12. Produktspesifikasjoner ut fra kategori (GitHub og SVN)**
 - [ ] 10.1 Opprett ny hovedpakke under "SOSI Produktspesifikasjoner" (under NVDB Datakatalogen)
-- [ ] 10.2 Generering av kategorivise pakker med tilhørende klasser (Scriptet `DakatUML2SOSIPS_1_Klasser_i_kategorier`)
+- [ ] 10.2 Generering av kategorivise pakker med tilhørende klasser (Scriptet `DakatUML2SOSIPS_1_Klasser_i_kategorier`). Genererer da pr i dag to pakker: Objektliste ferdigvegsdata for hhv SVV og Nye Veier.
 - [ ] 10.3 Innsnevring av egenskaper og tillatte verdier ut fra koblingstabeller (Scriptet `DakatUML2SOSIPS_2_Egenskaper_og_verdier`)
 - [ ] 10.4 Opprydding i arv og assosiasjoner (Scriptet `DakatUML2SOSIPS_3_Arv_og_assosiasjoner`)
 - [ ] 11.1 Eksport av XMI og generering av GML-skjema (Scriptet `DakatUML2SOSIPS_4_XMI_og_GML`)
