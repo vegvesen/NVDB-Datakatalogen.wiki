@@ -1,4 +1,4 @@
-Ved bruk ava EA 15: EA bør være satt til å bruke Jet 4.0, og MaxLocksPerFile i Registry bør være juster opp til f.eks. 25000.
+Ved bruk av EA 15: EA bør være satt til å bruke Jet 4.0, og MaxLocksPerFile i Registry bør være juster opp til f.eks. 25000.
 https://support.microsoft.com/en-us/help/815281/-file-sharing-lock-count-exceeded-error-message-during-large-transacti
 
 ***
