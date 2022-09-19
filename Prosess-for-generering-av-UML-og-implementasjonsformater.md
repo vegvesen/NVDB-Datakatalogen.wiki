@@ -74,13 +74,13 @@ Siste versjon av NVDB Datakatalogen i Accessformat må ligge på angitt mappe (f
 - [ ] 9.1 Endre versjonskontroll fra lokal XMI til SOSI-SVN (med filnavn NVDB Datakatalogen [versjonsnummer]) for hovedpakken NVDB Datakatalogen
 - [ ] 9.2 Sjekk inn til SVN
 Utenfor EA, i utforsker og vha Git-klient:
-- [ ] 9.3 Lag kopi av gammel 'NVDB Datakatalogen.xml' til 'NVDB Datakatalogen [versjonsnummer]' og sjekk inn på SVN
-- [ ] 9.4 Slett gammel 'NVDB Datakatalogen.xml' og sjekk inn på SVN
-- [ ] 9.5 Lag kopi av ny 'NVDB Datakatalogen [versjonsnummer].xml' til 'NVDB Datakatalogen.xml' og sjekk inn på SVN
-- [ ] 9.6 Slett 'NVDB Datakatalogen [versjonsnummer].xml' og sjekk inn på SVN
+- [ ] 9.3 Lag kopi av gammel ´NVDB Datakatalogen.xml´ til ´NVDB Datakatalogen [versjonsnummer]´ og sjekk inn på SVN
+- [ ] 9.4 Slett gammel ´NVDB Datakatalogen.xml´ og sjekk inn på SVN
+- [ ] 9.5 Lag kopi av ny ´NVDB Datakatalogen [versjonsnummer].xml´ til ´NVDB Datakatalogen.xml´ og sjekk inn på SVN
+- [ ] 9.6 Slett ´NVDB Datakatalogen [versjonsnummer].xml´ og sjekk inn på SVN
 I EA:
 - [ ] 9.7 Endre versjonskontroll tilbake fra SOSI-SVN til lokal XMI for hovedpakken NVDB Datakatalogen
-- [ ] 9.8 Flytt _AbstrakteKlasser tilbake til direkte under NVDB, ikke under NVDB Datakatalogen
+- [ ] 9.8 Flytt ´_AbstrakteKlasser´ tilbake til direkte under NVDB, ikke under NVDB Datakatalogen
 
 ***
 
