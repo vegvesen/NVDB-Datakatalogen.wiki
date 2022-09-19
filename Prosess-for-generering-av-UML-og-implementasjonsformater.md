@@ -19,9 +19,9 @@ Siste versjon av NVDB Datakatalogen i Accessformat må ligge på angitt mappe (f
 - [ ]  1.5 Kodelisteverdier (Scriptet `Dakat2UML 5_Kodelisteverdier`)
 - [ ]  1.6 Assosiasjoner (Scriptet `Dakat2UML 6_Assosiasjoner`)
 - [ ]  1.7 Diagrammer - maskinelt (Scriptet `Dakat2UML 7_Diagrammer`)
-- [ ]  1.9 Eksporter diagrammer for manuell gjennomgang
+- [ ]  1.9 Eksporter diagrammer for manuell gjennomgang: Velg pakken ´Vegobjekttyper´og kjør scriptet ´DOC Export diagrams as images´
 - [ ]  1.10 Diagrammer - manuell gjennomgang og oppretting
-- [ ]  1.11 Eksporter nye diagrammer
+- [ ]  1.11 Eksporter nye diagrammer: Velg pakken ´Vegobjekttyper´og kjøre scriptet ´DOC Export diagrams as images´
 
 **2. XMI-filer for UML-modellen (GitHub)**
 - [ ]  2.1 Sett opp versjonshåndtering og korrekt XMI-fil for nye objekttyper `[ID].xml`
